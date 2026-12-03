@@ -1,0 +1,12 @@
+# Datos y salidas del pipeline: no se suben al repositorio
+datos/*
+!datos/README.md
+lakehouse/
+*.duckdb
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Accesos directos de Google Drive y archivos de sistema de Windows
+*.gdoc
+desktop.ini

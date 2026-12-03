@@ -1,0 +1,14 @@
+[project]
+name = "proyecto-inf3862"
+version = "0.2.0"
+description = "Plataforma de datos para recetas y wearables · Proyecto INF3862"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1",
+    "pandas>=2.0",
+    "pyarrow>=15",
+    "matplotlib>=3.7",
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+]
